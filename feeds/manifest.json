@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-30T03:31:47Z",
+  "generatedUtc": "2026-11-30T15:41:33Z",
   "builder": "Build-SonicWallIoCFeed.ps1 v1.0",
   "canaryIP": "192.0.2.1",
   "budgets": {
@@ -8,17 +8,17 @@
   },
   "outputs": {
     "c2": 1,
-    "inboundCandidates": 27122,
+    "inboundCandidates": 27803,
     "inboundTz": 23997,
-    "inboundNsa": 27122,
-    "droppedForTzCap": 3125,
+    "inboundNsa": 27803,
+    "droppedForTzCap": 3806,
     "droppedForNsaCap": 0
   },
   "allowlist": {
     "customEntries": 8,
     "m365Version": "2026113000",
     "m365Ranges": 33,
-    "m365Source": "live",
+    "m365Source": "cache",
     "ipsProtected": 0
   },
   "sources": [
