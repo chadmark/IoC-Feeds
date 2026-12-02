@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-01T07:00:34Z",
+  "generatedUtc": "2026-12-02T04:38:53Z",
   "builder": "Build-SonicWallIoCFeed.ps1 v1.0",
   "canaryIP": "192.0.2.1",
   "budgets": {
@@ -8,10 +8,10 @@
   },
   "outputs": {
     "c2": 1,
-    "inboundCandidates": 26604,
+    "inboundCandidates": 26557,
     "inboundTz": 23997,
-    "inboundNsa": 26604,
-    "droppedForTzCap": 2607,
+    "inboundNsa": 26557,
+    "droppedForTzCap": 2560,
     "droppedForNsaCap": 0
   },
   "allowlist": {
@@ -41,8 +41,8 @@
       "url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
       "status": "live",
       "error": "",
-      "lines": 586,
-      "valid": 586,
+      "lines": 577,
+      "valid": 577,
       "cidrSkipped": 0,
       "ipv6Skipped": 0,
       "bogonDropped": 0,
@@ -67,8 +67,8 @@
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt",
       "status": "live",
       "error": "",
-      "lines": 16662,
-      "valid": 16662,
+      "lines": 16930,
+      "valid": 16930,
       "cidrSkipped": 0,
       "ipv6Skipped": 0,
       "bogonDropped": 0,
