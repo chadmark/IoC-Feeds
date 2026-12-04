@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-04T06:04:21Z",
+  "generatedUtc": "2026-12-04T15:01:29Z",
   "builder": "Build-SonicWallIoCFeed.ps1 v1.0",
   "canaryIP": "192.0.2.1",
   "budgets": {
@@ -8,10 +8,10 @@
   },
   "outputs": {
     "c2": 1,
-    "inboundCandidates": 27247,
+    "inboundCandidates": 27478,
     "inboundTz": 23997,
-    "inboundNsa": 27247,
-    "droppedForTzCap": 3250,
+    "inboundNsa": 27478,
+    "droppedForTzCap": 3481,
     "droppedForNsaCap": 0
   },
   "allowlist": {
