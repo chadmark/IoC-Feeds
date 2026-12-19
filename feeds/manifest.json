@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-19T00:39:28Z",
+  "generatedUtc": "2026-12-19T06:26:45Z",
   "builder": "Build-SonicWallIoCFeed.ps1 v1.0",
   "canaryIP": "192.0.2.1",
   "budgets": {
@@ -8,10 +8,10 @@
   },
   "outputs": {
     "c2": 1,
-    "inboundCandidates": 30315,
+    "inboundCandidates": 29349,
     "inboundTz": 23997,
-    "inboundNsa": 30315,
-    "droppedForTzCap": 6318,
+    "inboundNsa": 29349,
+    "droppedForTzCap": 5352,
     "droppedForNsaCap": 0
   },
   "allowlist": {
@@ -67,8 +67,8 @@
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt",
       "status": "live",
       "error": "",
-      "lines": 20268,
-      "valid": 20268,
+      "lines": 21163,
+      "valid": 21163,
       "cidrSkipped": 0,
       "ipv6Skipped": 0,
       "bogonDropped": 0,
