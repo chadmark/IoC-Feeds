@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-28T09:56:45Z",
+  "generatedUtc": "2026-12-28T20:53:26Z",
   "builder": "Build-SonicWallIoCFeed.ps1 v1.0",
   "canaryIP": "192.0.2.1",
   "budgets": {
@@ -8,10 +8,10 @@
   },
   "outputs": {
     "c2": 1,
-    "inboundCandidates": 31527,
+    "inboundCandidates": 32005,
     "inboundTz": 23997,
-    "inboundNsa": 31527,
-    "droppedForTzCap": 7530,
+    "inboundNsa": 32005,
+    "droppedForTzCap": 8008,
     "droppedForNsaCap": 0
   },
   "allowlist": {
@@ -41,8 +41,8 @@
       "url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
       "status": "live",
       "error": "",
-      "lines": 1884,
-      "valid": 1884,
+      "lines": 1865,
+      "valid": 1865,
       "cidrSkipped": 0,
       "ipv6Skipped": 0,
       "bogonDropped": 0,
